@@ -1,0 +1,7 @@
+__pycache__/
+out/
+competition.json
+RULES.txt
+kit.tar.gz
+*.tar.gz
+muse-usage.jsonl
